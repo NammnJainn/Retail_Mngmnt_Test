@@ -1,0 +1,6 @@
+@Retail_Management_HostAddress = http://localhost:5235
+
+GET {{Retail_Management_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
